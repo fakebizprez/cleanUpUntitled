@@ -13,8 +13,9 @@ function cleanUpUntitledFiles() {
   Logger.log('Starting cleanup of untitled files...');
   
   // Search for files in root folder matching name criteria
-  // Note: 'root' in parents ensures we only look at top-level files
-  var query = "'root' in parents and trashed = false and (name = 'Untitled Document' or name = 'Untitled Spreadsheet')";
+  // Note: 'root' in parents ensures we only look at top-level files.
+  // DriveApp uses Drive API v2 syntax, so we use 'title' instead of 'name'.
+  var query = "'root' in parents and trashed = false and (title = 'Untitled Document' or title = 'Untitled Spreadsheet')";
   var files = DriveApp.searchFiles(query);
   
   var processCount = 0;
