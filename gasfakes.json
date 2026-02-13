@@ -1,8 +1,0 @@
-{
-  "manifest": "./appsscript.json",
-  "clasp": "./.clasp.json",
-  "scriptId": "1I_ThC77TFLbixo5qhFg7MsICwGje2hLzb8f28tMsDHsk4yA9yljh74h5",
-  "documentId": null,
-  "cache": "/tmp/gas-fakes/cache",
-  "properties": "/tmp/gas-fakes/properties"
-}
