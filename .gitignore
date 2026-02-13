@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+.DS_Store*
+Thumbs.db
+*.swp
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# clasp
+# .clasp.json # Uncomment if you want to keep scriptId private
+.clasprc.json
+
+# Gemini CLI
+.gemini/tmp/
