@@ -15,8 +15,10 @@ dist/
 
 # Gemini CLI
 .gemini/tmp/
+.gemini/
 
 # Gemini CLI
 .gemini/tmp/
 
 docs/
+AGENTS.md
